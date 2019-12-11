@@ -1,1 +1,1 @@
-Welcome to the Superbuchaltung wiki! (Missspelling Indended)
+Welcome to the Ohno Buchaltung wiki! (Missspelling Indended)
